@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism · Blind comparison</title>
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="pair.css">
+<script src="pair.js" defer></script>
+</head>
+<body>
+<header><a href="../#gallery">← Prism gallery</a><span id="progress" aria-live="polite">Five scenes</span></header>
+<main>
+<h1>Which image feels closer?</h1>
+<p>Look for the texture of the wave and the shape of the original. Choose the version that keeps both.</p>
+<noscript>Enable JavaScript for the randomized pairs or <a href="../#gallery">return to the gallery</a>.</noscript>
+<section id="game">
+<div class="refs">
+<figure><img id="source" alt="Original scene"><figcaption>Original</figcaption></figure>
+<figure><img src="../media/wave.jpg" alt="Hokusai's Great Wave"><figcaption>Style reference</figcaption></figure>
+</div>
+<div class="pair">
+<button data-choice="A" disabled><img id="left" alt="First rendering"><strong>Prefer A</strong></button>
+<button data-choice="B" disabled><img id="right" alt="Second rendering"><strong>Prefer B</strong></button>
+</div>
+<div class="other"><button data-choice="tie" disabled>Equally good</button><button data-choice="skip" disabled>Skip</button></div>
+<p id="note" role="status">The order changes with each pair. Your choices stay in this tab.</p>
+</section>
+</main>
+<footer><a href="study-credits.txt">Study photographs</a><a href="https://github.com/Kiranmai890/neural-style-studio/blob/main/CREDITS.md">Artwork and sources ↗</a></footer>
+</body></html>

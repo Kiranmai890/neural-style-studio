@@ -1,0 +1,10 @@
+Prism evaluation inputs from scikit-learn's bundled sample photos.
+
+China, credited to danielbuechele, CC BY 2.0
+https://www.flickr.com/photos/danielbuechele/6061409035/sizes/z/in/photostream/
+
+Flower, credited to danielbuechele in the bundled README and linked to the vultilion account, CC BY 2.0
+https://www.flickr.com/photos/vultilion/6056698931/sizes/z/in/photostream/
+
+https://creativecommons.org/licenses/by/2.0/
+Both files were resized, then rendered with a learned network and iterative VGG optimization for comparison. The edge chart and grayscale ramp were generated locally. The tiger and wave source credits are at https://github.com/Kiranmai890/neural-style-studio/blob/main/CREDITS.md.

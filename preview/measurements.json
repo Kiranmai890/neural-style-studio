@@ -1,0 +1,139 @@
+{
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "driver": "610.91",
+  "training": null,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "precision": "fp32",
+  "batch": 1,
+  "rows": [
+    {
+      "device": "cpu",
+      "width": 160,
+      "method": "student",
+      "n": 30,
+      "p50_ms": 4.870049997407477,
+      "p95_ms": 5.496855001547374,
+      "images_sec": 202.6875011026489,
+      "peak_allocated_mib": null,
+      "onnx_max_abs": 1.7881393432617188e-07,
+      "content": 0.7246583700180054,
+      "style": 0.6042249798774719
+    },
+    {
+      "device": "cpu",
+      "width": 160,
+      "method": "iterative",
+      "n": 5,
+      "p50_ms": 1692.3588999925414,
+      "p95_ms": 1776.3927400053944,
+      "images_sec": 0.5839465706640747,
+      "peak_allocated_mib": null,
+      "content": 0.8539834022521973,
+      "style": 0.36815929412841797
+    },
+    {
+      "device": "cpu",
+      "width": 160,
+      "method": "identity",
+      "content": 0.0,
+      "style": 1.2828190326690674
+    },
+    {
+      "device": "cpu",
+      "width": 320,
+      "method": "student",
+      "n": 30,
+      "p50_ms": 15.056949996505864,
+      "p95_ms": 15.881489999446785,
+      "images_sec": 66.08577272109149,
+      "peak_allocated_mib": null,
+      "onnx_max_abs": 2.384185791015625e-07,
+      "content": 0.6714031100273132,
+      "style": 0.7381113767623901
+    },
+    {
+      "device": "cpu",
+      "width": 320,
+      "method": "iterative",
+      "n": 5,
+      "p50_ms": 6458.778599990183,
+      "p95_ms": 6628.090679991874,
+      "images_sec": 0.15455725895457034,
+      "peak_allocated_mib": null,
+      "content": 0.9444093704223633,
+      "style": 0.3625519275665283
+    },
+    {
+      "device": "cpu",
+      "width": 320,
+      "method": "identity",
+      "content": 0.0,
+      "style": 1.4111148118972778
+    },
+    {
+      "device": "cuda",
+      "width": 160,
+      "method": "student",
+      "n": 30,
+      "p50_ms": 7.2135499940486625,
+      "p95_ms": 7.314775002305396,
+      "images_sec": 138.54688329485825,
+      "peak_allocated_mib": 57.45361328125,
+      "onnx_max_abs": 1.7881393432617188e-07,
+      "content": 0.7246584892272949,
+      "style": 0.6042249202728271
+    },
+    {
+      "device": "cuda",
+      "width": 160,
+      "method": "iterative",
+      "n": 5,
+      "p50_ms": 168.8890000077663,
+      "p95_ms": 172.14110000350047,
+      "images_sec": 5.896126292153859,
+      "peak_allocated_mib": 128.29736328125,
+      "content": 0.8539091348648071,
+      "style": 0.36811384558677673
+    },
+    {
+      "device": "cuda",
+      "width": 160,
+      "method": "identity",
+      "content": 0.0,
+      "style": 1.2828189134597778
+    },
+    {
+      "device": "cuda",
+      "width": 320,
+      "method": "student",
+      "n": 30,
+      "p50_ms": 56.25999999756459,
+      "p95_ms": 56.942825002624886,
+      "images_sec": 17.77209913147834,
+      "peak_allocated_mib": 94.490234375,
+      "onnx_max_abs": 1.7881393432617188e-07,
+      "content": 0.6714032292366028,
+      "style": 0.7381114363670349
+    },
+    {
+      "device": "cuda",
+      "width": 320,
+      "method": "iterative",
+      "n": 5,
+      "p50_ms": 449.97990000410937,
+      "p95_ms": 451.6946399991866,
+      "images_sec": 2.223109391074235,
+      "peak_allocated_mib": 197.64404296875,
+      "content": 0.9445153474807739,
+      "style": 0.3624282479286194
+    },
+    {
+      "device": "cuda",
+      "width": 320,
+      "method": "identity",
+      "content": 0.0,
+      "style": 1.4111149311065674
+    }
+  ]
+}
